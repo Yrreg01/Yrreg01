@@ -1,4 +1,8 @@
-## Hi there 👋
+## Moin aus Hamburg 👋
+
+Hamburger Go-Spieler (ca 8kyu)
+
+Auf KGS, OGS und ExploreBaduk als Yrreg zu finden.
 
 <!--
 **Yrreg01/Yrreg01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
